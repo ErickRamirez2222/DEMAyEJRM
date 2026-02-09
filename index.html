@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<title>Día de San Valentín</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro">
+
+<div id="hearts"></div>
+
+<div class="hero">
+<h1 class="title">Día de San Valentín</h1>
+<button class="enter-btn" onclick="entrar()">Entrar 💌</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="app.js"></script>
+
+<script>
+gsap.from(".title",{opacity:0,y:80,duration:1.5});
+gsap.from(".enter-btn",{opacity:0,scale:0.5,delay:1,duration:1});
+</script>
+
+</body>
+</html>

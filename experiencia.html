@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<title>San Valentín</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<audio id="music">
+<source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- CARTA 3D -->
+<div id="introCarta" class="escena3d">
+
+<div class="carta3dIntro">
+
+<div class="tapa3d"></div>
+
+<div class="papel3d">
+<h2>Para ti ❤️</h2>
+</div>
+
+</div>
+
+</div>
+
+<!-- PARTÍCULAS -->
+<div id="particles"></div>
+
+<!-- PREGUNTA -->
+<div class="scene" id="pregunta" style="opacity:0;">
+
+<div class="card-pregunta">
+
+<h2>¿Quieres ser mi san valentín?</h2>
+
+<div class="buttons">
+<button id="si">SI 💖</button>
+<button id="no">NO 😈</button>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CARTA FINAL -->
+<div class="carta3d" id="carta">
+<h1>Gracias por hacerme el más feliz del mundo</h1>
+<p>Te amo demasiado y espero poder seguir siendo tu san valentin por bastantes años mas❤️</p>
+<div class="foto-romantica">
+<img src="assets/foto.jpg" alt="Nosotros ❤️">
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+
+</html>
